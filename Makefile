@@ -29,6 +29,7 @@ os.iso: kernel.elf boot/grub.cfg boot/orama-bg.png tact.bin
 	mkdir -p iso/boot/grub
 	cp kernel.elf tact.bin iso/boot/
 	cp boot/grub.cfg boot/orama-bg.png iso/boot/grub/
+	mkdir -p iso/licenses && cp LICENSE THIRD-PARTY.md LICENSES/* iso/licenses/
 	grub-mkrescue -o $@ iso/
 KVM = $(shell test -w /dev/kvm && echo -enable-kvm -cpu host || echo -cpu max)
 disk.img:

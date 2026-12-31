@@ -39,12 +39,15 @@ These are ideas to build together, not finished features: kiosks and single-purp
 4. A first product for one specific customer use.
 
 ## Build it
-    sudo apt install build-essential gcc-multilib grub-pc-bin grub-common xorriso mtools qemu-system-x86
+    sudo apt install build-essential gcc-multilib grub-pc-bin grub-efi-amd64-bin grub-common xorriso mtools qemu-system-x86
     git clone https://github.com/aemiliotis/orama-os.git
     cd orama-os
     make run
 
 Details, drivers and limits: [docs/TECHNICAL.md](docs/TECHNICAL.md).
+
+## Download
+A ready-made ISO is on the [Releases page](https://github.com/aemiliotis/orama-os/releases).
 
 ## Join in
 Testers with real PCs, driver and kernel developers, designers and translators are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), or open an issue with your computer model and what worked.
